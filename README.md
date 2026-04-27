@@ -1,4 +1,4 @@
-# Theo Kalogridis
+# Theodoros Kalogridakis
 
 **I build AI agents and automation systems.**
 
